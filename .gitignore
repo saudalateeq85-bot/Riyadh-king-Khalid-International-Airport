@@ -1,0 +1,33 @@
+# Blender backup & autosave files
+*.blend1
+*.blend2
+*.blend3
+*.blend@
+*.blend.autosave
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.vscode/
+.idea/
+
+# Credentials & local secrets (never commit)
+.env
+*.pem
+*.key
+secrets.*
+tokens.*
+
+# Heavy intermediate render caches / temporary frames
+renders/tmp/
+renders/raw_exr/
+*.exr
